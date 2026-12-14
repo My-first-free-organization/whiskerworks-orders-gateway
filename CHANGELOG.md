@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 180
-- orders-gateway: maintenance and dependency updates (2026-12-11 14:06)
+## Sprint 181
+- orders-gateway: maintenance and dependency updates (2026-12-14 07:47)
