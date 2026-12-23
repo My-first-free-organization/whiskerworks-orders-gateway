@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.4.0
-- orders improvements batch 3
+## Sprint 201
+- orders-gateway: maintenance and dependency updates (2026-12-23 14:03)
